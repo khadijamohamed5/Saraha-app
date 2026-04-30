@@ -1,0 +1,32 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "## to build the project ```shell docker-compose build ``` when chnage on Dockerfile",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "myApp": "node --watch ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.4.1",
+    "file-type": "^20.5.0",
+    "google-auth-library": "^10.6.2",
+    "helmet": "^8.1.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.23.0",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.5",
+    "redis": "^5.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}
