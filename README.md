@@ -1,4 +1,4 @@
-# Saraha App 🚀
+# Saraha App 
 A secure, high-performance messaging backend application built with Node.js, Express, MongoDB, and Redis. Designed to handle anonymous and public messaging with robust security features like Two-Factor Authentication (2FA), JWT Refresh Tokens, and Role-Based Access Control.
 
 ---
